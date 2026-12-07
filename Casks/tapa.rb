@@ -1,6 +1,6 @@
 cask "tapa" do
-  version "1.0.24"
-  sha256 "9d92b26da869060056bf2f99eaeacc560a68c3a0772929b1bdaacec426157aef"
+  version "1.0.25"
+  sha256 "b9c8f42bc4af0b4507021df6fd2d32419c9ff3fb04179e1dae4d7b366f02e4e7"
 
   url "https://github.com/sventmueller/tapa/releases/download/v#{version}/Tapa-#{version}.dmg"
   name "Tapa"
