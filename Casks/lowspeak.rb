@@ -1,6 +1,6 @@
 cask "lowspeak" do
-  version "1.0.6"
-  sha256 "1032c8cefd4427065c03cfe79ef83d616a4ec0e4dbadc5b657129001dd8aca4e"
+  version "1.0.7"
+  sha256 "a51bf2e9be0d4655e9472e08f3f4828c5ca9c07fcdf4a0791cb0d6d3e9db8b4c"
 
   url "https://github.com/sventmueller/lowspeak/releases/download/v#{version}/Lowspeak-#{version}.dmg"
   name "Lowspeak"
