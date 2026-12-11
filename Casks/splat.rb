@@ -1,6 +1,6 @@
 cask "splat" do
-  version "1.0.20"
-  sha256 "0ceaf35ff177ff2bd3759cebe1fd91f96aab2c3868267aae86f41dc5f7fe0ec9"
+  version "1.0.21"
+  sha256 "14176e9b8407c69674b5f5b49ac91921d94eb4f897be7ce3600623cacae7b4d0"
 
   url "https://github.com/sventmueller/splat/releases/download/v#{version}/Splat-#{version}.dmg"
   name "Splat"
