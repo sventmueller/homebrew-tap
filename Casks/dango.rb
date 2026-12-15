@@ -1,6 +1,6 @@
 cask "dango" do
-  version "1.0.41"
-  sha256 "1f560e13785de874ed8ad79f836ada74bdc3bd4cf423ed54b2bc540b84300188"
+  version "1.0.42"
+  sha256 "8f5761822b1d2cdb05162c7c27d151c15f7be3844416463956bf1b7e231e3858"
 
   url "https://github.com/sventmueller/dango/releases/download/v#{version}/Dango-#{version}.dmg"
   name "Dango"
