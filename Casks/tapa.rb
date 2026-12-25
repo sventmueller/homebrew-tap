@@ -1,8 +1,11 @@
 cask "tapa" do
-  version "1.0.35"
-  sha256 "f97ee8f9c06204cb69194663b2ca6af5170a8f2b14e45de29d2650275572c872"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/sventmueller/tapa/releases/download/v#{version}/Tapa-#{version}.dmg"
+  version "1.0.36"
+  sha256 arm:   "c27db7a187c53427a42a1bf92be987c1d9ee1847456fbf4ed402ffdc3d273e49",
+         intel: "bf6a9f734ad4aa7d516412d569f1162293d6e08008f695086e19f098887f794a"
+
+  url "https://github.com/sventmueller/tapa/releases/download/v#{version}/Tapa-#{version}-#{arch}.dmg"
   name "Tapa"
   desc "Fast, native terminal with workspaces and agents"
   homepage "https://github.com/sventmueller/tapa"
