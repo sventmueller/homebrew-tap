@@ -1,8 +1,11 @@
 cask "dango" do
-  version "1.0.55"
-  sha256 "554a99d43b67c1670d0f8861ef03379f51a39c94c8664a54020a4555a98f8541"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/sventmueller/dango/releases/download/v#{version}/Dango-#{version}.dmg"
+  version "1.0.56"
+  sha256 arm:   "791619df63a530829df2a72332ed7b454904bb1e46906b2188ec602fcf7546e5",
+         intel: "4fa89fd230a63ed6a600089e1477b307621868a3dbf37ac9a5a493fc877cc8a9"
+
+  url "https://github.com/sventmueller/dango/releases/download/v#{version}/Dango-#{version}-#{arch}.dmg"
   name "Dango"
   desc "Editor for working with coding agents"
   homepage "https://github.com/sventmueller/dango"
