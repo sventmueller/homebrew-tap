@@ -1,9 +1,9 @@
 cask "dango" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.56"
-  sha256 arm:   "791619df63a530829df2a72332ed7b454904bb1e46906b2188ec602fcf7546e5",
-         intel: "4fa89fd230a63ed6a600089e1477b307621868a3dbf37ac9a5a493fc877cc8a9"
+  version "1.0.57"
+  sha256 arm:   "0f53c55df87fcc661fc807c4d277b3b4d27dd098ccb9410ddf06fe090b921cc6",
+         intel: "d127710a8999cc8d887a4fbf87f7c8d84a4d8937c3d5ccd5c40c84e66a4008d9"
 
   url "https://github.com/sventmueller/dango/releases/download/v#{version}/Dango-#{version}-#{arch}.dmg"
   name "Dango"
